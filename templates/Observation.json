@@ -1,0 +1,10 @@
+{
+  "resourceType" : "Observation",
+  "status" : "final",
+  "code" : {
+    "coding" : [ ]
+  },
+  "subject" : {
+    "reference" : "Patient/f001"
+  }
+}
